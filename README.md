@@ -35,6 +35,7 @@ Full list: [Google Scholar](https://scholar.google.com/citations?user=GuwU95QAAA
 | Repository | Description |
 |---|---|
 | [Explainable-AI-Framework](https://github.com/abhiresearch24/Explainable-AI-Framework) | Model comparison and SHAP / PDP / ICE explanations for tabular regression, built for interpreting simulation surrogates |
+| [Clustering-and-Optimisation-Framework](https://github.com/abhiresearch24/Clustering-and-Optimisation-Framework) | Coupling Clustering with optimisation to identify meaningful regions and decide bound of optimisation |
 
 ### Tools
 
