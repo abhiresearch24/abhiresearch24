@@ -27,6 +27,7 @@ I work at the intersection of **scientific machine learning**, **uncertainty qua
 - **Analyzing the impact of charge particle rebound on spherical collector efficiency via explainable machine learning** — *Powder Technology* 469 (2025) 121803. [DOI](https://doi.org/10.1016/j.powtec.2025.121803)
 - **Influence of nonuniform electric field due to a spherical collector on the particles' dynamics in quiescent air** — *Journal of Electrostatics* 129 (2024) 103916. [DOI](https://doi.org/10.1016/j.elstat.2024.103916)
 - **Conditioning-dependent variational inference for uncertainty quantification in physics-based inverse problems** — *Probabilistic Engineering Mechanics* (under revision). [arXiv](https://arxiv.org/abs/2609.25145)
+- **Optimal Sensor Placement for Joint Estimation of Jet-Face and Side-Edge Heat-Transfer Coefficients in Jet Impingement Cooling** - International Journal of Thermal Sciences (Submitted)
 - **Machine learning-based regime identification and size-resolved optimization of charged-particle capture and rebound on spherical collectors** — in preparation for journal submission.
 
 Full list: [Google Scholar](https://scholar.google.com/citations?user=GuwU95QAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0002-2269-0105)
