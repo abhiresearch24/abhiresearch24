@@ -19,7 +19,7 @@ I work at the intersection of **scientific machine learning**, **uncertainty qua
 
 - **Bayesian inverse problems & UQ** —amortized posterior inference using physics-informed surrogates (PINN, DeepONet) trained without labelled solver data, with variational (VAE-based) and simulation-based (neural posterior estimation) encoders, benchmarked against MCMC to show when the uncertainty can be trusted
 - **Identifiability & sensor placement** — optimal experimental design for inverse heat transfer in jet impingement cooling: Fisher-information-based sensor layouts with certified bounds, joint estimation of jet-face and side-edge HTCs, validated on CFD–CHT data.
-- **Charged-particle transport** — CFD + electrostatics + particle tracing for aerosol deposition, rebound and capture on charged collectors
+- **Charged-particle transport and capture** — CFD + electrostatics + particle tracing for aerosol deposition, rebound and capture on charged collectors
 - **Explainable ML & multiobjective optimisation** — interpretable surrogates (SHAP, PDP, ALE) and surrogate-assisted multi-objective optimisation (NSGA-II) for compact electrostatic particle collectors
 
 ### Publications
